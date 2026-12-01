@@ -1,144 +1,156 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Baba Restaurant & Cafe - نموذج تجريبي للمطاعم والكافيهات">
-  <title>Baba Restaurant & Cafe | Demo</title>
-  <link rel="stylesheet" href="Css/Master.css">
+  <meta name="description" content="Coffee & corner coffee shop — freshly brewed coffee and delicious treats.">
+  <title>Coffee & corner | Coffee Shop</title>
+  <link rel="stylesheet" href="css/master.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-
-  <header class="header">
-    <a class="logo" href="#home">BABA<span>.</span></a>
-
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="فتح القائمة" aria-expanded="false"
-      aria-controls="navLinks">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">الرئيسية</a>
-      <a href="#menu">المنيو</a>
-      <a href="#about">عنّا</a>
-      <a href="#contact">التواصل</a>
+  <header class="navbar">
+    <a href="#home" class="logo">Coffee <span>&</span> corner</a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#cart">Cart <span class="cart-badge" id="nav-cart-count">0</span></a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <a class="header-btn" href="#menu">اكتشف المنيو</a>
+    <a href="#menu" class="nav-button">Order Now</a>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow">WELCOME TO BABA</p>
-        <h1>طعم تحبه،<br><span>وجو تعيشه</span></h1>
-        <p class="hero-text">
-          اكتشف تجربة تجمع بين الأكل اللذيذ والمشروبات المميزة
-          وأجواء مناسبة لقضاء وقت جميل.
-        </p>
-        <a class="primary-btn" href="#menu">اكتشف قائمتنا <span>←</span></a>
-        <p class="demo-note">نموذج تصميم تجريبي غير رسمي</p>
+        <p class="eyebrow">YOUR DAILY DOSE OF HAPPINESS</p>
+        <h1>Life Begins<br>After <span>Coffee.</span></h1>
+        <p class="hero-text">Freshly brewed coffee, delicious treats, and cozy moments. Your favorite corner of happiness is waiting for you.</p>
+        <a href="#menu" class="button">Explore Our Menu</a>
+        <div class="hero-note"><span aria-hidden="true">☕</span> Made with love. Served with warmth.</div>
       </div>
-
       <div class="hero-image">
-        <img
-          src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85"
-          alt="طبق طعام مقدم في مطعم"
-        >
-        <div class="image-label">
-          <span>GOOD FOOD</span>
-          <strong>GOOD MOOD</strong>
-        </div>
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Fresh coffee on a wooden table">
+        <div class="image-label"><span>Freshly Brewed</span><strong>Every Single Day</strong></div>
       </div>
     </section>
 
-    <section class="features">
-      <article><span>01</span><div><h3>أكل متنوع</h3><p>خيارات تناسب أذواقًا مختلفة</p></div></article>
-      <article><span>02</span><div><h3>مشروبات مميزة</h3><p>قهوة ومشروبات منعشة</p></div></article>
-      <article><span>03</span><div><h3>وقت أحلى</h3><p>مكان للّمة والأصدقاء</p></div></article>
+    <section class="features" aria-label="Our features">
+      <article class="feature"><span class="feature-icon" aria-hidden="true">☕</span><h3>Quality Coffee</h3><p>Carefully selected beans in every cup.</p></article>
+      <article class="feature"><span class="feature-icon" aria-hidden="true">🥐</span><h3>Fresh Treats</h3><p>Delicious bites made for your coffee break.</p></article>
+      <article class="feature"><span class="feature-icon" aria-hidden="true">♡</span><h3>Cozy Moments</h3><p>A warm place to relax and feel at home.</p></article>
     </section>
 
-    <section class="menu-section" id="menu">
-      <div class="section-heading">
-        <p class="eyebrow">TASTE THE DIFFERENCE</p>
-        <h2>اختار <span>المفضل عندك</span></h2>
-        <p>أمثلة توضيحية لأقسام المنيو — الأسعار والأصناف تحتاج تأكيد المطعم.</p>
-      </div>
-
-      <div class="menu-grid">
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="برجر">
-          <div class="card-content">
-            <span class="category">FOOD</span>
-            <h3>برجر</h3>
-            <p>أفكار لوجبات البرجر المميزة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
-          </div>
-        </article>
-
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=700&q=80" alt="بيتزا">
-          <div class="card-content">
-            <span class="category">FOOD</span>
-            <h3>بيتزا</h3>
-            <p>قسم مخصص لأصناف البيتزا.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
-          </div>
-        </article>
-
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="مشروب بارد">
-          <div class="card-content">
-            <span class="category">DRINKS</span>
-            <h3>مشروبات باردة</h3>
-            <p>قسم للميلك شيك والمشروبات المنعشة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
-          </div>
-        </article>
-
-        <article class="menu-card">
-          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="قهوة">
-          <div class="card-content">
-            <span class="category">COFFEE</span>
-            <h3>قهوة ومشروبات ساخنة</h3>
-            <p>قسم لعشاق القهوة والمشروبات الساخنة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="about-section" id="about">
+    <section class="about section" id="about">
       <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="أجواء مطعم">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85" alt="Cozy coffee shop interior" loading="lazy">
       </div>
       <div class="about-content">
-        <p class="eyebrow">OUR STORY</p>
-        <h2>المكان مش أكل وبس،<br><span>دي تجربة كاملة</span></h2>
-        <p>
-          مساحة للتعريف بالمطعم وأجوائه والخدمات التي يقدمها.
-          يمكن تخصيص هذا القسم بعد تأكيد المعلومات من صاحب النشاط.
-        </p>
-        <a class="text-link" href="#contact">تعرّف على تفاصيل التواصل ←</a>
+        <p class="eyebrow">OUR LITTLE STORY</p>
+        <h2>A Little Coffee.<br>A Lot of <span>Love.</span></h2>
+        <p>At Coffee corner, we believe that the best moments often begin with a great cup of coffee.</p>
+        <p>From the first morning espresso to an afternoon latte, every cup is prepared to make your day a little brighter.</p>
+        <a href="#contact" class="text-link">Follow Us →</a>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <p class="eyebrow">COME SAY HELLO</p>
-      <h2>مستنيين زيارتك</h2>
-      <p>يمكن هنا إضافة العنوان المعتمد وساعات العمل ووسيلة التواصل الرسمية.</p>
-      <div class="contact-details">
-        <span>📍 أسيوط — يُراجع العنوان قبل النشر</span>
-        <span>☎️ يُضاف رقم التواصل بعد التأكد منه</span>
+    <section class="menu section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">MADE FRESH FOR YOU</p>
+        <h2>Our Favorite <span>Sips</span></h2>
+        <p>Find your next favorite cup.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Creamy latte" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>Classic Latte</h3><span>$4.50</span></div><p>Espresso blended with silky steamed milk.</p><button class="add-to-cart" data-name="Classic Latte" data-price="4.50">Add to Cart +</button></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80" alt="Espresso coffee" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>Rich Espresso</h3><span>$3.00</span></div><p>A bold and smooth shot of pure coffee.</p><button class="add-to-cart" data-name="Rich Espresso" data-price="3.00">Add to Cart +</button></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80" alt="Iced coffee" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>Iced Coffee</h3><span>$4.00</span></div><p>Chilled coffee for a refreshing break.</p><button class="add-to-cart" data-name="Iced Coffee" data-price="4.00">Add to Cart +</button></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=80" alt="Cappuccino" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>Cappuccino</h3><span>$4.25</span></div><p>Espresso, steamed milk, and soft foam.</p><button class="add-to-cart" data-name="Cappuccino" data-price="4.25">Add to Cart +</button></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Freshly brewed coffee" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>House Coffee</h3><span>$3.50</span></div><p>Our everyday favorite, brewed fresh.</p><button class="add-to-cart" data-name="House Coffee" data-price="3.50">Add to Cart +</button></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Fresh bakery treats" loading="lazy">
+          <div class="menu-info"><div class="menu-title"><h3>Fresh Pastry</h3><span>$3.75</span></div><p>A buttery treat to make your day sweeter.</p><button class="add-to-cart" data-name="Fresh Pastry" data-price="3.75">Add to Cart +</button></div>
+        </article>
       </div>
     </section>
+
+    <section class="cart section" id="cart">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your Shopping <span>Cart</span></h2>
+        <p>Add items from the menu and review your total here.</p>
+      </div>
+      <div class="cart-box">
+        <div class="cart-top"><p>Items in cart: <strong id="cart-count">0</strong></p><button id="clear-cart" class="clear-button" type="button">Clear Cart</button></div>
+        <div id="cart-items" class="cart-items" aria-live="polite"><p class="empty-cart">Your cart is empty.</p></div>
+        <div class="cart-bottom"><h3>Total: <span>$<span id="cart-total">0.00</span></span></h3><p class="cart-note">Demo cart only — no real orders or payments are processed.</p></div>
+      </div>
+    </section>
+
+    <section class="offer">
+      <div><p class="eyebrow">A LITTLE TREAT FOR YOU</p><h2>Good Coffee.<br>Better Days.</h2><p>Take a break, enjoy a cup, and make the moment yours.</p><a href="#menu" class="button button-light">Find Your Favorite</a></div>
+    </section>
+
+   <section class="contact section" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">WE'D LOVE TO SEE YOU</p>
+    <h2>Let's Have a <span>Coffee</span></h2>
+    <p>
+      Have a question? We'd love to hear from you.
+    </p>
+  </div>
+
+  <div class="contact-box">
+    <div>
+      <span class="contact-icon" aria-hidden="true">📍</span>
+      <h3>Visit Us</h3>
+      <p>Main Street</p>
+      <p>Kharga , New Valley , Egypt</p>
+    </div>
+
+    <div>
+      <span class="contact-icon" aria-hidden="true">🕒</span>
+      <h3>Opening Hours</h3>
+      <p>Monday – Sunday</p>
+      <p>8:00 AM – 10:00 PM</p>
+    </div>
+
+    <div>
+      <span class="contact-icon" aria-hidden="true">✉️</span>
+      <h3>Say Hello</h3>
+      <p>
+        <a 
+        href="mailto:hello@example.com"> hello@example.com</a>
+      </p>
+      <p>email.</p>
+    </div>
+  </div>
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d75808.19527569714!2d30.463019676815488!3d25.446095084121932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x144769c42c39a78d%3A0x8b33d1061f9ca91c!2sKharga%2C%20The%20New%20Valley%20Governorate!5e1!3m2!1sen!2seg!4v1796082833197!5m2!1sen!2seg%22"></iframe>
+  </div>
+</section>
   </main>
 
   <footer class="footer">
-    <a class="logo" href="#home">BABA<span>.</span></a>
-    <p>نموذج تجريبي لتصميم موقع مطعم وكافيه</p>
-    <a href="#home">العودة للأعلى ↑</a>
+    <a href="#home" class="logo">Coffee <span>&</span> corner</a>
+    <p>Good coffee, good people, good moments.</p>
+    <p class="copyright">© <span id="year">2026</span> Coffee & corner.</p>
   </footer>
-
+  <a href="https://wa.me/201000000000?text= Hello, I would like to order " class="wa-btn" target="_blank">order on whatsApp</a>
 </body>
 </html>
