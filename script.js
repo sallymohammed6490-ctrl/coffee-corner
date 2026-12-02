@@ -129,3 +129,5 @@ clearCartButton.addEventListener("click", () => {
 
 yearElement.textContent = new Date().getFullYear();
 updateCart();
+
+document.addEventListener('click', function (e) { if (e.target.closest('button')) alert('JS شغال'); });
