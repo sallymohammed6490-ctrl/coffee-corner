@@ -11,7 +11,13 @@ const yearElement = document.getElementById("year");
 
 // Keep one entry per product and track its quantity.
 
-let cart = JSON.parse(localStorage.getItem("coffeeCornerCart")) || [];
+let cart = [];
+try {
+  cart = JSON.parse(localStorage.getItem("coffeeCornerCart")) || [];
+  if (!Array.isArray(cart)) cart = [];
+} catch (error) {
+  cart = [];
+}
 
 function updateCart() {
   cartItemsElement.replaceChildren();
@@ -78,7 +84,11 @@ function updateCart() {
   cartCountElement.textContent = totalItems;
   navCartCountElement.textContent = totalItems;
   cartTotalElement.textContent = totalPrice.toFixed(2);
-  localStorage.setItem("coffeeCornerCart", JSON.stringify(cart));
+  try {
+    localStorage.setItem("coffeeCornerCart", JSON.stringify(cart));
+  } catch (error) {
+    // Storage blocked on this browser: the cart still works for this visit.
+  }
 }
 
 function addProduct(name, price) {
@@ -129,5 +139,3 @@ clearCartButton.addEventListener("click", () => {
 
 yearElement.textContent = new Date().getFullYear();
 updateCart();
-
-document.addEventListener('click', function (e) { if (e.target.closest('button')) alert('JS شغال'); });
